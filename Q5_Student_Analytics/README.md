@@ -8,7 +8,7 @@ Riya 70 75 80 80
 Karan 30 50 60 90
 
 ## Sample Output 1
-Class Average: 68.33
+Class Average: 68.89
 Topper: Aman
 Number of Students Passed: 2
 Failed Students: Karan
@@ -22,8 +22,8 @@ Karan 50 50 50 80
 ## Sample Output 2
 Class Average: 76.67
 Topper: Aman
-Number of Students Passed: 2
-Failed Students: Karan
+Number of Students Passed: 3
+Failed Students: None
 
 ## Sample Input 3 - Attendance Failure
 3
